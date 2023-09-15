@@ -1,4 +1,4 @@
-To add your item to the spawn menu, first you have to use the `Add()` method like so:
+To add your item to the spawn menu, you have to use the `Add()` method like so:
 # First way
 ### 
 `public Dictionary<string, GameObject> TESTMOD;` 
